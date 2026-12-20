@@ -8,7 +8,7 @@ export const profile = {
   email: 'shivamchaubey.official21@gmail.com',
   linkedin: 'https://www.linkedin.com/in/shivam-chaubey-9ba228245/',
   github: 'https://github.com/Shivi-cell',
-  resume: '/Shivam_Chaubey_Resume.pdf',
+  resume: `${import.meta.env.BASE_URL}Shivam_Chaubey_Resume.pdf`,
   about: [
     'I am a backend-focused software engineer working primarily with Java, Spring Boot, REST APIs and MongoDB.',
     'My work includes building enterprise application capabilities, integrating services, designing backend workflows and improving data-access performance.',
